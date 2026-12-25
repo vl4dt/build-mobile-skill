@@ -11,6 +11,10 @@
 
 This skill gives AI coding agents deep expertise in **Android, Flutter, Kotlin Multiplatform (KMP), and SwiftUI** development. It encodes SDK-first workflows, cross-platform compatibility matrices, and iOS/macOS build guidance for remote Mac setups — so the agent scaffolds, builds, tests, and debugs mobile apps using proper SDK commands instead of manual file manipulation.
 
+## Why I built this
+
+Mobile is where AI coding agents fail hardest: SDK paths, Gradle versions, signing, emulator quirks, remote Mac builds. I encoded SDK-first workflows and compatibility matrices into a portable skill so agents scaffold, build, test, and debug Android/Flutter/KMP/SwiftUI apps with real commands instead of hand-editing configs.
+
 ## What's Included
 
 | File | Purpose |
